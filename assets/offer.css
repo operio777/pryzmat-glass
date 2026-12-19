@@ -1,0 +1,14 @@
+.pgLinks{padding-block:36px 48px}
+.pgLinks h2,.pgCopy h2{font-size:clamp(24px,3vw,36px);line-height:1.15;letter-spacing:-.03em;margin:0 0 18px}
+.pgLinks>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:0 26px}
+.pgLinks a{border-top:1px solid #d6dee9;padding:16px 0;color:#254d99;font-weight:700;line-height:1.45}
+.pgLinks a:hover{text-decoration:underline}
+.pgCopy{padding-top:48px;scroll-margin-top:100px}
+.pgCopy section{max-width:780px;padding:20px 0}
+.pgCopy p{font-size:18px;line-height:1.7;color:#404d61}
+.pgHero.subHero{height:auto;min-height:0;padding-bottom:72px;background-color:#10233a}
+.pgHero .heroText{padding-top:76px}
+.pgHero h1{font-size:clamp(34px,5vw,68px);overflow-wrap:anywhere;line-height:1.08;letter-spacing:-.04em}
+.pgHero .shade{background:linear-gradient(90deg,rgba(8,19,35,.95),rgba(8,19,35,.62))}
+#formularz{scroll-margin-top:86px}
+@media(max-width:680px){.pgHero .heroText{padding-top:44px}.pgHero.subHero{padding-bottom:42px}.pgCopy p{font-size:16px}.pgLinks{padding-block:24px}.pgHero .actions{flex-wrap:wrap}}
